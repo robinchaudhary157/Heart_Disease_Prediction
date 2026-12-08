@@ -2,9 +2,9 @@ import streamlit as st
 import pandas as pd
 import joblib
 
-model = joblib.load("LR_Heart.pkl")
-scaler = joblib.load("scaler.pkl")
-expected_columns = joblib.load("columns.pkl")
+model = joblib.load("app_file/LR_Heart.pkl")
+scaler = joblib.load("app_file/scaler.pkl")
+expected_columns = joblib.load("app_file/columns.pkl")
 
 st.title("Heart Strock Prediction by Robin 😔")
 st.markdown("Provide the Following Details")
